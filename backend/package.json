@@ -1,0 +1,12 @@
+{
+  "name": "@docs-reviewer/backend",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "python app.py",
+    "migrate": "alembic upgrade head",
+    "migrate:create": "alembic revision --autogenerate",
+    "test": "pytest",
+    "seed": "python seed.py"
+  }
+}
