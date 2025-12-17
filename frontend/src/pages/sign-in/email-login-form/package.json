@@ -1,0 +1,5 @@
+{
+  "name": "@docs-reviewer/email-login-form",
+  "version": "0.1.0",
+  "main": "index.tsx"
+}
