@@ -2,6 +2,8 @@
 
 A document review platform that allows users to access and consume video courses and document attachments with progress tracking.
 
+Deploy: [https://docs-reviewer.onrender.com](https://docs-reviewer.onrender.com/)
+
 ## Setup & Installation
 
 1. Clone the repository:
