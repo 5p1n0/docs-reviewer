@@ -5,7 +5,9 @@ const CoursesDashboard = () => {
   const location = useLocation();
   const userName = location.state?.userName || "Dummy";
 
-  return <CoursesLanding userName={userName} />;
+  return (
+    <CoursesLanding userName={userName} />
+  );
 };
 
 export default CoursesDashboard;

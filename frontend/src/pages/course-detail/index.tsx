@@ -1,30 +1,16 @@
-import { useState } from 'react';
-import { CourseDetailProps } from './shared/types';
-import { getCourseContent } from './data/get-course-content';
-import CourseDetailUI from './ui';
+import { useParams, useNavigate } from 'react-router-dom';
+import CourseContent from '@docs-reviewer/course-content';
 
-const CourseDetail = ({ courseId, onContentComplete, onBack }: CourseDetailProps) => {
-  const [courseData, setCourseData] = useState(() => getCourseContent(courseId));
+const CourseDetail = () => {
+  const { courseId } = useParams();
+  const navigate = useNavigate();
 
-  const handleMarkComplete = (contentId: string) => {
-    setCourseData((prev) => ({
-      ...prev,
-      contents: prev.contents.map((content) =>
-        content.id === contentId
-          ? { ...content, completed: true }
-          : content
-      ),
-    }));
-    
-    onContentComplete?.(contentId);
+  const handleBack = () => {
+    navigate('/courses');
   };
 
   return (
-    <CourseDetailUI
-      courseData={courseData}
-      onMarkComplete={handleMarkComplete}
-      onBack={onBack}
-    />
+    <CourseContent courseId={courseId ?? "1"} onBack={handleBack} />
   );
 };
 
