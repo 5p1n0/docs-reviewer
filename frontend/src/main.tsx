@@ -19,12 +19,11 @@ const router = createBrowserRouter([
     path: "/courses",
     element: <CoursesDashboard />,
     errorElement: <NotFoundPage />,
-    children: [
-      {
-        path: ":courseId",
-        element: <CourseDetail />,
-      },
-    ],
+  },
+  {
+    path: "/courses/detail/:courseId",
+    element: <CourseDetail />,
+    errorElement: <NotFoundPage />,
   },
 ]);
 
